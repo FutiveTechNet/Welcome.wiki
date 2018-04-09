@@ -1,0 +1,5 @@
+Futivte TechNet is a one stop IT Solutions Company that excels in all the major production and services sectors of the IT industry. Our prime focus is to enable streamlining methods for companies, replacing outdated or redundant systems and automating process to increase efficiency and productive output.
+
+Futive TechNet carries over 8 years of expertise in corporate identity creation, mobile applications and game development, web hosting, design and development and desktop solutions to the deliver industry leading process implementation and automated integrations to your corporate operations.
+
+We are associated with some of the leading educational and VR apps publishers on Google Play and Apple App Store, and provide design, development and maintenance to a number of local and international brands. Our solutions are completely modular and flexible, and can be customized for any organization of any size.
